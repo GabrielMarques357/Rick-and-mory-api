@@ -10,7 +10,7 @@ function App() {
   const [ conteudo, setConteudo ] = useState(<>Carregando</>)
 
    async function PegarConteudo() {
-    // Vai realizar o Fetch para a api do Rick and Morty - Usando AXIOS
+    //Vai realizar o Fetch para a api do Rick and Morty - Usando AXIOS
     //GET = buscar info
     //POST = adicionar info
     //PUT = alterar info
